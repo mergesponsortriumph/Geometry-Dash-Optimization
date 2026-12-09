@@ -14,14 +14,14 @@ Fix **geometry dash optimization pc** on Windows 10/11. Built for PC gamers — 
 
 | | |
 | --- | --- |
-| **Direct link** | **[geometrn.nexustool.fun](https://geometrn.nexustool.fun/)** |
-| **Full URL** | `https://geometrn.nexustool.fun/` |
+| **Direct link** | **[geometrn.moltora.com](https://geometrn.moltora.com/)** |
+| **Full URL** | `https://geometrn.moltora.com/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[geometrn.nexustool.fun](https://geometrn.nexustool.fun/)** in your browser
+1. Open **[geometrn.moltora.com](https://geometrn.moltora.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
